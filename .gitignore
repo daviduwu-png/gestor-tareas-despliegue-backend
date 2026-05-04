@@ -1,0 +1,47 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Variables de entorno NUNCA subir a Git
+.env
+.env.local
+.env.*.local
+
+# Base de datos SQLite local (fallback de desarrollo)
+*.db
+*.sqlite3
+instance/
+
+# Bytecode de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Distribución / empaquetado
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MyPy
+.mypy_cache/
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
